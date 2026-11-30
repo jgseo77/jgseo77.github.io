@@ -20,7 +20,7 @@
     // → Play 는 referrer(utm) 로, App Store 는 ct 로 넘어가 각 콘솔에서 집계된다(기우뚱 마을 · AEON · VALIX · FRONTLINE · 또박또박과 같은 규칙).
     // IOS_ID — App Store 1.0. IOS_LIVE 가 false 면 아이폰은 이 페이지에 머물고, App Store 버튼은 「출시 대기 중」 알림을 띄운다.
     // ⚠️ App Store 공개되면 IOS_LIVE = true 로 + 홈(/index.html) 카드의 App Store 링크에서 onclick 알림 빼기.
-    var IOS_ID = '6832269497', IOS_LIVE = false;
+    var IOS_ID = '6832269497', IOS_LIVE = true; // App Store 1.0 공개 2026-11-30
     (function () {
       var src = (new URLSearchParams(location.search).get('s') || 'web')
                   .replace(/[^a-z0-9_-]/gi, '').slice(0, 30) || 'web';
