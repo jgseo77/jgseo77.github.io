@@ -20,7 +20,7 @@
     // → Play 는 referrer(utm) 로, App Store 는 ct 로 넘어가 각 콘솔에서 집계된다(우지끈 왕국 /toppleton 과 같은 규칙).
     // ⚠️ 출시 전: PLAY_LIVE · IOS_LIVE 가 false 면 그 기기는 이 페이지에 머물고, 그 스토어 버튼은 「출시 대기 중」 알림을 띄운다.
     //    Play 공개되면 PLAY_LIVE = true, App Store 공개되면 IOS_LIVE = true.
-    var IOS_ID = '6837240008', IOS_LIVE = false, PLAY_LIVE = false;
+    var IOS_ID = '6837240008', IOS_LIVE = false, PLAY_LIVE = true;   // Play 공개됨(2026-12 — 홈 카드를 넣으며 확인) · App Store 는 심사 대기
     (function () {
       var src = (new URLSearchParams(location.search).get('s') || 'web')
                   .replace(/[^a-z0-9_-]/gi, '').slice(0, 30) || 'web';
